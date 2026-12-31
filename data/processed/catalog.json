@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T00:34:46.483Z",
+  "updatedAt": "2026-12-31T00:34:46.946Z",
   "sources": {
     "active": {
-      "latestDate": "2026-12-29",
-      "snapshotCount": 153,
+      "latestDate": "2026-12-30",
+      "snapshotCount": 154,
       "historyFile": "history-active.json",
       "latestFile": "latest-active.json"
     }
